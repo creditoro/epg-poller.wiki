@@ -1,10 +1,10 @@
 EPG Poller is an ETL (extract, transform and load) application for Creditoro.
-It's extracting channel - and production data from [tvtid.tv2.dk](https://tvtid.tv2.dk) and transforms that data to requests that the [Creditoro API](https://api.creditoro.nymann.dev) can understand.
+It's extracting channel - and production data from [tvtid.tv2.dk](https://tvtid.tv2.dk) and transforms said data to requests that the [Creditoro API](https://api.creditoro.nymann.dev) can understand.
 
 ### User Manual
 If Docker Compose is not installed on your system, please [install it](https://docs.docker.com/compose/install/).  
 
-Now one can write following command and the EPG-Poller will run automatically once ever 24 hours.
+Now you can write the following command and the EPG-Poller will run automatically once ever 24 hours.
 
 `docker-compose up`
 
